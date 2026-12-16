@@ -1,0 +1,17 @@
+# Suchmaschinen und KI-Assistenten sind willkommen.
+User-agent: *
+Allow: /
+
+# Ausdrücklich erlaubt: Suche und Assistenten von OpenAI, Anthropic, Google, Apple und Perplexity
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://bajramhajdini.de/sitemap.xml
